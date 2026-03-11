@@ -1,0 +1,172 @@
+[
+  {
+    "id": 1,
+    "customer_id": 1,
+    "restaurant_id": 1,
+    "items": [
+      {"menu_id": 2, "quantity": 1, "unit_price": 12.99, "special_instructions": "Extra spicy"},
+      {"menu_id": 3, "quantity": 2, "unit_price": 3.49, "special_instructions": null}
+    ],
+    "subtotal": 19.97,
+    "tax": 1.60,
+    "delivery_fee": 3.50,
+    "tip": 4.00,
+    "total": 29.07,
+    "status": "delivered",
+    "payment_method": "credit_card",
+    "order_type": "delivery",
+    "ordered_at": "2024-10-15T12:30:00Z",
+    "estimated_delivery": "2024-10-15T13:15:00Z",
+    "delivered_at": "2024-10-15T13:05:00Z",
+    "delivery_address": {
+      "street": "123 Maple Drive",
+      "city": "San Francisco",
+      "state": "California",
+      "zip": "94102"
+    }
+  },
+  {
+    "id": 2,
+    "customer_id": 3,
+    "restaurant_id": 2,
+    "items": [
+      {"menu_id": 4, "quantity": 2, "unit_price": 18.50, "special_instructions": null},
+      {"menu_id": 5, "quantity": 1, "unit_price": 22.00, "special_instructions": "No wasabi"},
+      {"menu_id": 6, "quantity": 2, "unit_price": 4.50, "special_instructions": null}
+    ],
+    "subtotal": 68.00,
+    "tax": 5.44,
+    "delivery_fee": 0.00,
+    "tip": 12.00,
+    "total": 85.44,
+    "status": "delivered",
+    "payment_method": "digital_wallet",
+    "order_type": "dine_in",
+    "ordered_at": "2024-10-16T18:00:00Z",
+    "estimated_delivery": null,
+    "delivered_at": null,
+    "delivery_address": null
+  },
+  {
+    "id": 3,
+    "customer_id": 5,
+    "restaurant_id": 5,
+    "items": [
+      {"menu_id": 13, "quantity": 1, "unit_price": 32.00, "special_instructions": null},
+      {"menu_id": 14, "quantity": 1, "unit_price": 14.00, "special_instructions": "No bread on top (gluten allergy)"},
+      {"menu_id": 15, "quantity": 1, "unit_price": 12.00, "special_instructions": null}
+    ],
+    "subtotal": 58.00,
+    "tax": 4.64,
+    "delivery_fee": 0.00,
+    "tip": 10.00,
+    "total": 72.64,
+    "status": "completed",
+    "payment_method": "credit_card",
+    "order_type": "dine_in",
+    "ordered_at": "2024-10-17T19:30:00Z",
+    "estimated_delivery": null,
+    "delivered_at": null,
+    "delivery_address": null
+  },
+  {
+    "id": 4,
+    "customer_id": 2,
+    "restaurant_id": 4,
+    "items": [
+      {"menu_id": 10, "quantity": 2, "unit_price": 11.99, "special_instructions": "Extra salsa verde"},
+      {"menu_id": 11, "quantity": 1, "unit_price": 13.49, "special_instructions": "No sour cream"},
+      {"menu_id": 12, "quantity": 1, "unit_price": 7.99, "special_instructions": null}
+    ],
+    "subtotal": 45.46,
+    "tax": 3.64,
+    "delivery_fee": 4.99,
+    "tip": 5.00,
+    "total": 59.09,
+    "status": "in_transit",
+    "payment_method": "credit_card",
+    "order_type": "delivery",
+    "ordered_at": "2024-10-18T20:15:00Z",
+    "estimated_delivery": "2024-10-18T21:00:00Z",
+    "delivered_at": null,
+    "delivery_address": {
+      "street": "456 Oak Avenue",
+      "city": "Los Angeles",
+      "state": "California",
+      "zip": "90001"
+    }
+  },
+  {
+    "id": 5,
+    "customer_id": 6,
+    "restaurant_id": 3,
+    "items": [
+      {"menu_id": 7, "quantity": 1, "unit_price": 13.00, "special_instructions": "Well done"},
+      {"menu_id": 8, "quantity": 1, "unit_price": 16.50, "special_instructions": null}
+    ],
+    "subtotal": 29.50,
+    "tax": 2.36,
+    "delivery_fee": 3.99,
+    "tip": 6.00,
+    "total": 41.85,
+    "status": "preparing",
+    "payment_method": "debit_card",
+    "order_type": "delivery",
+    "ordered_at": "2024-10-18T21:00:00Z",
+    "estimated_delivery": "2024-10-18T21:45:00Z",
+    "delivered_at": null,
+    "delivery_address": {
+      "street": "789 Pine Street",
+      "city": "Chicago",
+      "state": "Illinois",
+      "zip": "60601"
+    }
+  },
+  {
+    "id": 6,
+    "customer_id": 4,
+    "restaurant_id": 1,
+    "items": [
+      {"menu_id": 2, "quantity": 2, "unit_price": 12.99, "special_instructions": "Extra spicy, no cream"},
+      {"menu_id": 3, "quantity": 3, "unit_price": 3.49, "special_instructions": null}
+    ],
+    "subtotal": 36.45,
+    "tax": 2.92,
+    "delivery_fee": 3.50,
+    "tip": 7.00,
+    "total": 49.87,
+    "status": "pending",
+    "payment_method": "cash",
+    "order_type": "delivery",
+    "ordered_at": "2024-10-19T11:00:00Z",
+    "estimated_delivery": "2024-10-19T11:45:00Z",
+    "delivered_at": null,
+    "delivery_address": {
+      "street": "12 MG Road",
+      "city": "Bangalore",
+      "state": "Karnataka",
+      "zip": "560001"
+    }
+  },
+  {
+    "id": 7,
+    "customer_id": 1,
+    "restaurant_id": 3,
+    "items": [
+      {"menu_id": 7, "quantity": 2, "unit_price": 13.00, "special_instructions": null},
+      {"menu_id": 9, "quantity": 2, "unit_price": 9.00, "special_instructions": null}
+    ],
+    "subtotal": 44.00,
+    "tax": 3.52,
+    "delivery_fee": 0.00,
+    "tip": 8.00,
+    "total": 55.52,
+    "status": "cancelled",
+    "payment_method": "credit_card",
+    "order_type": "pickup",
+    "ordered_at": "2024-10-14T17:00:00Z",
+    "estimated_delivery": null,
+    "delivered_at": null,
+    "delivery_address": null
+  }
+]

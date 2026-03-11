@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "first_name": "Alice",
+    "last_name": "Johnson",
+    "email": "alice.johnson@email.com",
+    "phone": "+1-555-0101",
+    "address": {
+      "street": "123 Maple Drive",
+      "city": "San Francisco",
+      "state": "California",
+      "zip": "94102",
+      "country": "USA"
+    },
+    "date_of_birth": "1990-04-15",
+    "registered_at": "2023-01-10T08:30:00Z",
+    "is_premium": true,
+    "loyalty_points": 2450,
+    "preferences": {
+      "dietary": ["vegetarian"],
+      "favorite_cuisines": ["Indian", "Italian"],
+      "spice_tolerance": "high",
+      "allergies": []
+    }
+  },
+  {
+    "id": 2,
+    "first_name": "Bob",
+    "last_name": "Martinez",
+    "email": "bob.martinez@email.com",
+    "phone": "+1-555-0202",
+    "address": {
+      "street": "456 Oak Avenue",
+      "city": "Los Angeles",
+      "state": "California",
+      "zip": "90001",
+      "country": "USA"
+    },
+    "date_of_birth": "1985-11-22",
+    "registered_at": "2023-03-05T14:20:00Z",
+    "is_premium": false,
+    "loyalty_points": 870,
+    "preferences": {
+      "dietary": [],
+      "favorite_cuisines": ["Mexican", "Japanese"],
+      "spice_tolerance": "medium",
+      "allergies": ["shellfish"]
+    }
+  },
+  {
+    "id": 3,
+    "first_name": "Chloe",
+    "last_name": "Nakamura",
+    "email": "chloe.nakamura@email.com",
+    "phone": "+81-90-1234-5678",
+    "address": {
+      "street": "8-2 Shibuya",
+      "city": "Tokyo",
+      "state": "Kanto",
+      "zip": "150-0002",
+      "country": "Japan"
+    },
+    "date_of_birth": "1995-07-03",
+    "registered_at": "2023-06-18T10:00:00Z",
+    "is_premium": true,
+    "loyalty_points": 5200,
+    "preferences": {
+      "dietary": ["pescatarian"],
+      "favorite_cuisines": ["Japanese", "French"],
+      "spice_tolerance": "low",
+      "allergies": ["peanuts"]
+    }
+  },
+  {
+    "id": 4,
+    "first_name": "David",
+    "last_name": "Patel",
+    "email": "david.patel@email.com",
+    "phone": "+91-98765-43210",
+    "address": {
+      "street": "12 MG Road",
+      "city": "Bangalore",
+      "state": "Karnataka",
+      "zip": "560001",
+      "country": "India"
+    },
+    "date_of_birth": "1988-02-28",
+    "registered_at": "2022-11-01T09:15:00Z",
+    "is_premium": false,
+    "loyalty_points": 1100,
+    "preferences": {
+      "dietary": ["vegan"],
+      "favorite_cuisines": ["Indian"],
+      "spice_tolerance": "high",
+      "allergies": ["dairy", "eggs"]
+    }
+  },
+  {
+    "id": 5,
+    "first_name": "Emma",
+    "last_name": "Durand",
+    "email": "emma.durand@email.com",
+    "phone": "+33-6-1234-5678",
+    "address": {
+      "street": "25 Boulevard Haussmann",
+      "city": "Paris",
+      "state": "Ile-de-France",
+      "zip": "75009",
+      "country": "France"
+    },
+    "date_of_birth": "1992-09-10",
+    "registered_at": "2024-01-20T16:45:00Z",
+    "is_premium": true,
+    "loyalty_points": 3800,
+    "preferences": {
+      "dietary": [],
+      "favorite_cuisines": ["French", "Italian", "Japanese"],
+      "spice_tolerance": "low",
+      "allergies": ["gluten"]
+    }
+  },
+  {
+    "id": 6,
+    "first_name": "Frank",
+    "last_name": "O'Brien",
+    "email": "frank.obrien@email.com",
+    "phone": "+1-555-0606",
+    "address": {
+      "street": "789 Pine Street",
+      "city": "Chicago",
+      "state": "Illinois",
+      "zip": "60601",
+      "country": "USA"
+    },
+    "date_of_birth": "1978-12-05",
+    "registered_at": "2023-08-12T11:30:00Z",
+    "is_premium": false,
+    "loyalty_points": 320,
+    "preferences": {
+      "dietary": [],
+      "favorite_cuisines": ["Italian", "Mexican"],
+      "spice_tolerance": "medium",
+      "allergies": []
+    }
+  }
+]

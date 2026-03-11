@@ -1,0 +1,157 @@
+[
+  {
+    "id": 1,
+    "name": "The Spice Garden",
+    "cuisine": "Indian",
+    "address": {
+      "street": "42 Curry Lane",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "zip": "400001",
+      "country": "India"
+    },
+    "phone": "+91-22-2345-6789",
+    "email": "info@spicegarden.com",
+    "rating": 4.5,
+    "is_active": true,
+    "opening_hours": {
+      "monday": {"open": "10:00", "close": "22:00"},
+      "tuesday": {"open": "10:00", "close": "22:00"},
+      "wednesday": {"open": "10:00", "close": "22:00"},
+      "thursday": {"open": "10:00", "close": "22:00"},
+      "friday": {"open": "10:00", "close": "23:00"},
+      "saturday": {"open": "11:00", "close": "23:00"},
+      "sunday": {"open": "11:00", "close": "21:00"}
+    },
+    "tags": ["vegetarian-friendly", "spicy", "family-dining"],
+    "owner": "Rajesh Kumar",
+    "established": "2015-03-12",
+    "seating_capacity": 80,
+    "delivery_available": true,
+    "category_ids": [1, 2]
+  },
+  {
+    "id": 2,
+    "name": "Sakura Sushi Bar",
+    "cuisine": "Japanese",
+    "address": {
+      "street": "15 Blossom Street",
+      "city": "Tokyo",
+      "state": "Kanto",
+      "zip": "100-0001",
+      "country": "Japan"
+    },
+    "phone": "+81-3-1234-5678",
+    "email": "contact@sakurasushi.jp",
+    "rating": 4.8,
+    "is_active": true,
+    "opening_hours": {
+      "monday": {"open": "11:30", "close": "21:30"},
+      "tuesday": {"open": "11:30", "close": "21:30"},
+      "wednesday": {"open": "11:30", "close": "21:30"},
+      "thursday": {"open": "11:30", "close": "21:30"},
+      "friday": {"open": "11:30", "close": "22:30"},
+      "saturday": {"open": "12:00", "close": "22:30"},
+      "sunday": {"open": "12:00", "close": "20:00"}
+    },
+    "tags": ["sushi", "premium", "sake-bar"],
+    "owner": "Yuki Tanaka",
+    "established": "2018-07-01",
+    "seating_capacity": 45,
+    "delivery_available": false,
+    "category_ids": [3]
+  },
+  {
+    "id": 3,
+    "name": "Bella Napoli",
+    "cuisine": "Italian",
+    "address": {
+      "street": "88 Via Roma",
+      "city": "Naples",
+      "state": "Campania",
+      "zip": "80100",
+      "country": "Italy"
+    },
+    "phone": "+39-081-765-4321",
+    "email": "ciao@bellanapoli.it",
+    "rating": 4.3,
+    "is_active": true,
+    "opening_hours": {
+      "monday": {"open": "12:00", "close": "23:00"},
+      "tuesday": {"open": "12:00", "close": "23:00"},
+      "wednesday": {"open": "12:00", "close": "23:00"},
+      "thursday": {"open": "12:00", "close": "23:00"},
+      "friday": {"open": "12:00", "close": "00:00"},
+      "saturday": {"open": "12:00", "close": "00:00"},
+      "sunday": {"open": "12:00", "close": "22:00"}
+    },
+    "tags": ["pizza", "pasta", "wine", "romantic"],
+    "owner": "Marco Rossi",
+    "established": "2010-11-20",
+    "seating_capacity": 120,
+    "delivery_available": true,
+    "category_ids": [4, 5]
+  },
+  {
+    "id": 4,
+    "name": "El Fuego Taqueria",
+    "cuisine": "Mexican",
+    "address": {
+      "street": "200 Sunset Boulevard",
+      "city": "Los Angeles",
+      "state": "California",
+      "zip": "90028",
+      "country": "USA"
+    },
+    "phone": "+1-323-555-0142",
+    "email": "hola@elfuegotaqueria.com",
+    "rating": 4.1,
+    "is_active": true,
+    "opening_hours": {
+      "monday": {"open": "09:00", "close": "22:00"},
+      "tuesday": {"open": "09:00", "close": "22:00"},
+      "wednesday": {"open": "09:00", "close": "22:00"},
+      "thursday": {"open": "09:00", "close": "22:00"},
+      "friday": {"open": "09:00", "close": "23:30"},
+      "saturday": {"open": "10:00", "close": "23:30"},
+      "sunday": {"open": "10:00", "close": "21:00"}
+    },
+    "tags": ["tacos", "burritos", "casual", "late-night"],
+    "owner": "Carlos Mendez",
+    "established": "2020-01-15",
+    "seating_capacity": 60,
+    "delivery_available": true,
+    "category_ids": [6]
+  },
+  {
+    "id": 5,
+    "name": "Le Petit Bistro",
+    "cuisine": "French",
+    "address": {
+      "street": "7 Rue de la Paix",
+      "city": "Paris",
+      "state": "Ile-de-France",
+      "zip": "75002",
+      "country": "France"
+    },
+    "phone": "+33-1-4260-1234",
+    "email": "bonjour@lepetitbistro.fr",
+    "rating": 4.7,
+    "is_active": false,
+    "opening_hours": {
+      "monday": null,
+      "tuesday": {"open": "12:00", "close": "22:00"},
+      "wednesday": {"open": "12:00", "close": "22:00"},
+      "thursday": {"open": "12:00", "close": "22:00"},
+      "friday": {"open": "12:00", "close": "23:00"},
+      "saturday": {"open": "12:00", "close": "23:00"},
+      "sunday": {"open": "12:00", "close": "21:00"}
+    },
+    "tags": ["fine-dining", "wine", "brunch", "romantic"],
+    "owner": "Pierre Dubois",
+    "established": "2008-05-10",
+    "seating_capacity": 35,
+    "delivery_available": false,
+    "category_ids": [5, 7]
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "North Indian",
+    "description": "Rich curries, tandoori dishes, and naan breads from Northern India",
+    "image_url": "/images/categories/north-indian.jpg"
+  },
+  {
+    "id": 2,
+    "name": "South Indian",
+    "description": "Dosas, idlis, sambhar, and coconut-based dishes from Southern India",
+    "image_url": "/images/categories/south-indian.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Japanese",
+    "description": "Sushi, ramen, tempura, and traditional Japanese cuisine",
+    "image_url": "/images/categories/japanese.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Pizza",
+    "description": "Wood-fired, Neapolitan, and gourmet pizza varieties",
+    "image_url": "/images/categories/pizza.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Fine Dining",
+    "description": "Premium multi-course meals with curated wine pairings",
+    "image_url": "/images/categories/fine-dining.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Mexican Street Food",
+    "description": "Tacos, burritos, quesadillas, and authentic Mexican flavors",
+    "image_url": "/images/categories/mexican.jpg"
+  },
+  {
+    "id": 7,
+    "name": "French Cuisine",
+    "description": "Classic French dishes, pastries, and bistro-style cooking",
+    "image_url": "/images/categories/french.jpg"
+  }
+]

@@ -1,0 +1,196 @@
+================================================================================
+              RESTAURANT FOOD API - LAUNCH GUIDE (via Uvicorn)
+================================================================================
+
+Generated on : 2026-03-06
+Project Path  : /media/jeevananil/datadrive/test-workspace/fastapi/test00
+Python Version: 3.10+
+Framework     : FastAPI 0.115.0
+ASGI Server   : Uvicorn 0.30.6
+
+================================================================================
+1. PREREQUISITES
+================================================================================
+
+  1.1  Ensure Python 3.10+ is installed:
+
+       $ python3 --version
+
+  1.2  Navigate to the project directory:
+
+       $ cd /media/jeevananil/datadrive/test-workspace/fastapi/test00
+
+  1.3  (Optional) Create and activate a virtual environment:
+
+       $ python3 -m venv venv
+       $ source venv/bin/activate          # Linux / macOS
+       $ venv\Scripts\activate             # Windows
+
+  1.4  Install dependencies:
+
+       $ pip install -r requirements.txt
+
+================================================================================
+2. LAUNCHING THE SERVER
+================================================================================
+
+  --------------------
+  2.1  DEVELOPMENT MODE (with auto-reload)
+  --------------------
+
+       $ python3 -m uvicorn app.main:app --reload
+
+       - Runs on    : http://127.0.0.1:8000
+       - Auto-reload: Enabled (restarts on code changes)
+       - Use for    : Local development only
+
+  --------------------
+  2.2  DEVELOPMENT MODE (custom host & port)
+  --------------------
+
+       $ python3 -m uvicorn app.main:app --reload --host 0.0.0.0 --port 8080
+
+       - Runs on    : http://0.0.0.0:8080
+       - Accessible : From other devices on the same network
+       - Use for    : Testing from other machines / mobile devices
+
+  --------------------
+  2.3  PRODUCTION MODE (single worker)
+  --------------------
+
+       $ python3 -m uvicorn app.main:app --host 0.0.0.0 --port 8000
+
+       - Auto-reload: Disabled
+       - Use for    : Simple production deployments
+
+  --------------------
+  2.4  PRODUCTION MODE (multiple workers)
+  --------------------
+
+       $ python3 -m uvicorn app.main:app --host 0.0.0.0 --port 8000 --workers 4
+
+       - Workers    : 4 (adjust based on CPU cores, recommended: 2 * cores + 1)
+       - Use for    : High-traffic production environments
+
+  --------------------
+  2.5  WITH SSL/HTTPS
+  --------------------
+
+       $ python3 -m uvicorn app.main:app \
+             --host 0.0.0.0 \
+             --port 443 \
+             --ssl-keyfile ./key.pem \
+             --ssl-certfile ./cert.pem
+
+       - Use for    : Secure HTTPS connections
+
+  --------------------
+  2.6  WITH CUSTOM LOG LEVEL
+  --------------------
+
+       $ python3 -m uvicorn app.main:app --reload --log-level debug
+
+       - Log levels : critical, error, warning, info (default), debug, trace
+       - Use for    : Debugging request/response issues
+
+================================================================================
+3. VERIFYING THE SERVER
+================================================================================
+
+  Once the server is running, you should see output like:
+
+       INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+       INFO:     Started reloader process [12345] using StatReload
+       INFO:     Started server process [12346]
+       INFO:     Waiting for application startup.
+       INFO:     Application startup complete.
+
+  3.1  Health Check:
+
+       $ curl http://localhost:8000/health
+
+       Expected response:
+       {"status": "healthy"}
+
+  3.2  Root Endpoint:
+
+       $ curl http://localhost:8000/
+
+       Returns API info and available endpoint paths.
+
+================================================================================
+4. API DOCUMENTATION (AUTO-GENERATED)
+================================================================================
+
+  Swagger UI (Interactive) : http://localhost:8000/docs
+  ReDoc (Read-only)        : http://localhost:8000/redoc
+  OpenAPI JSON Schema      : http://localhost:8000/openapi.json
+
+================================================================================
+5. AVAILABLE API ENDPOINTS
+================================================================================
+
+  Base URL: http://localhost:8000/api/v1
+
+  RESTAURANTS   : /api/v1/restaurants       (12 endpoints)
+  CATEGORIES    : /api/v1/categories        ( 6 endpoints)
+  MENUS         : /api/v1/menus             ( 8 endpoints)
+  CUSTOMERS     : /api/v1/customers         (10 endpoints)
+  ORDERS        : /api/v1/orders            ( 6 endpoints)
+  REVIEWS       : /api/v1/reviews           ( 7 endpoints)
+  ANALYTICS     : /api/v1/analytics         ( 6 endpoints)
+                                            ─────────────
+  TOTAL                                      57 endpoints
+
+================================================================================
+6. QUICK TEST COMMANDS
+================================================================================
+
+  # List all restaurants
+  $ curl http://localhost:8000/api/v1/restaurants/
+
+  # Get a specific restaurant
+  $ curl http://localhost:8000/api/v1/restaurants/1
+
+  # Search menus by keyword
+  $ curl "http://localhost:8000/api/v1/menus/search?q=chicken"
+
+  # Filter vegetarian menu items
+  $ curl "http://localhost:8000/api/v1/menus/?vegetarian=true"
+
+  # Get analytics dashboard
+  $ curl http://localhost:8000/api/v1/analytics/dashboard
+
+  # Get top spenders
+  $ curl http://localhost:8000/api/v1/analytics/customers/top-spenders
+
+================================================================================
+7. STOPPING THE SERVER
+================================================================================
+
+  Press CTRL+C in the terminal where Uvicorn is running.
+
+  If running in background:
+
+       $ kill $(lsof -t -i:8000)           # Kill process on port 8000
+
+================================================================================
+8. COMMON UVICORN FLAGS REFERENCE
+================================================================================
+
+  Flag                  Description                     Default
+  ────────────────────  ──────────────────────────────  ──────────────
+  --host HOST           Bind address                    127.0.0.1
+  --port PORT           Bind port                       8000
+  --reload              Enable auto-reload              Disabled
+  --workers N           Number of worker processes      1
+  --log-level LEVEL     Log level                       info
+  --ssl-keyfile PATH    SSL key file                    None
+  --ssl-certfile PATH   SSL certificate file            None
+  --timeout-keep-alive  Keep-alive timeout (seconds)    5
+  --limit-concurrency   Max concurrent connections      None
+  --limit-max-requests  Max requests before restart     None
+
+================================================================================
+                              END OF LAUNCH GUIDE
+================================================================================
